@@ -2,4 +2,4 @@ Know More At: [Portfolio](https://theshiva.xyz/) , [Projects](https://theshiva.x
 
 ### Projects 
 
-[Keyzen](https://KeyZen.theshiva.xyz) - A minimal typing test website with mechanical keybaord sound and preview (500 plus users)
+[Keyzen](https://KeyZen.theshiva.xyz) - A minimal typing test website with mechanical keyboard sound and preview (500 plus users)
